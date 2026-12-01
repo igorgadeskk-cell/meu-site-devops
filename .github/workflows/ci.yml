@@ -8,7 +8,7 @@ on:
 jobs:
 
   setup:
-    name: 🔧 Setup
+    name: Setup
     runs-on: ubuntu-latest
     steps:
       - name: Checkout código
@@ -18,7 +18,7 @@ jobs:
         run: ls -la
 
   validation:
-    name: ✅ Validação
+    name: Validação
     runs-on: ubuntu-latest
     needs: setup
     steps:
@@ -38,10 +38,10 @@ jobs:
           grep -q "<h1>" index.html || { echo "Erro: <h1> ausente"; exit 1; }
 
       - name: Validação concluída
-        run: echo "Arquivo OK ✅"
+        run: echo "Arquivo OK"
 
   build:
-    name: 🏗️ Build (simulado)
+    name: Build (simulado)
     runs-on: ubuntu-latest
     needs: validation
     steps:
@@ -57,7 +57,7 @@ jobs:
         run: ls -la dist
 
   deploy:
-    name: 🚀 Deploy (informativo)
+    name: Deploy (informativo)
     runs-on: ubuntu-latest
     needs: build
     steps:
