@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps na prática</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+    h1 { margin-bottom: .25rem; }
+    .versao { display: inline-block; background: #e8f5e9; color: #1b5e20; padding: .2rem .7rem; border-radius: 999px; font-size: .9rem; }
+    .fluxo { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1.5rem 0; }
+    .etapa { background: #f1f3f5; border: 1px solid #ced4da; border-radius: 8px; padding: .5rem .9rem; }
+    footer { margin-top: 2rem; font-size: .85rem; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>🚀 Meu primeiro CI/CD</h1>
+  <p>Deploy automático com GitHub Actions + Cloudflare Pages</p>
+  <p><span class="versao">Versão 1.0</span></p>
+
+  <h2>Como funciona o pipeline</h2>
+  <div class="fluxo">
+    <span class="etapa">git push</span> →
+    <span class="etapa">GitHub Actions (CI)</span> →
+    <span class="etapa">Cloudflare Pages (CD)</span> →
+    <span class="etapa">Site publicado</span>
+  </div>
+
+  <footer>Projeto da disciplina – Igor Gades Feijó</footer>
+</body>
+</html>
